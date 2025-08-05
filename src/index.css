@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+/* App specific styles */
+body {
+  margin: 0;
+  font-family: 'Outfit', 'Roboto', 'Arial', sans-serif;
+  line-height: 1.4;
+  background-color: rgba(10, 10, 10, 1);
+  color: rgba(255, 255, 255, 1);
+}
+
+/* Custom utility classes - Running App Specific Styles */
+.status-bar {
+  position: fixed;
+  top: 0;
+  width: 390px;
+  z-index: 10;
+}
+
+.nav-item.active {
+  border-top-color: rgba(239, 255, 0, 1);
+  border-top-style: solid;
+  border-top-width: 2px;
+}
+
+.goal-progress-bar {
+  height: 6px;
+}
+
+.activity-card {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.run-card {
+  background-color: rgba(26, 26, 26, 1);
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid rgba(42, 42, 42, 1);
+  border-radius: 2px;
+}
+
+.run-card:hover {
+  box-shadow: 0 0 8px 0 rgba(0, 239, 255, 0.7), 0 0 16px 0 rgba(0, 239, 255, 0.4);
+}
+
+.goal-card {
+  background-color: rgba(26, 26, 26, 1);
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid rgba(42, 42, 42, 1);
+  border-radius: 12px 0 12px 0;
+}
+
+.goal-card:hover {
+  box-shadow: 0 0 8px 0 rgba(0, 239, 255, 0.7), 0 0 16px 0 rgba(0, 239, 255, 0.4);
+}
+
+.form-input {
+  background-color: rgba(26, 26, 26, 1);
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  color: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(42, 42, 42, 1);
+}
+
+.form-input:focus {
+  outline: none;
+  box-shadow: 0 0 8px 0 rgba(239, 255, 0, 0.7), 0 0 16px 0 rgba(239, 255, 0, 0.4);
+  border-color: rgba(239, 255, 0, 1);
+}
+
+.form-select {
+  background-color: rgba(26, 26, 26, 1);
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  color: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(42, 42, 42, 1);
+}
+
+.period-selector.active {
+  background-color: rgba(239, 255, 0, 1);
+  font-weight: 500;
+  color: rgba(10, 10, 10, 1);
+}
+
+.stat-card {
+  background-color: rgba(26, 26, 26, 1);
+  padding: 0.75rem;
+  border: 1px solid rgba(42, 42, 42, 1);
+}
+
+.chart-type.active {
+  background-color: rgba(239, 255, 0, 1);
+  color: rgba(10, 10, 10, 1);
+}
+
+.milestone-card {
+  background-color: rgba(26, 26, 26, 1);
+  padding: 1rem;
+  border: 1px solid rgba(42, 42, 42, 1);
+}
+
+.stats-card {
+  background-color: rgba(26, 26, 26, 1);
+  padding: 1rem;
+  border: 1px solid rgba(42, 42, 42, 1);
+}
+
+.pace-distribution-bar {
+  background-color: rgba(42, 42, 42, 1);
+  height: 12px;
+  margin-bottom: 0.5rem;
+  border-radius: 2px;
+}
+
+.pace-segment {
+  display: inline-block;
+  height: 100%;
+}
